@@ -85,6 +85,7 @@ fun SettingsScreen(viewModel: SettingsViewModel) {
                     is ChildDeviceState.Connected -> Icons.Filled.Check to "Connected"
                     is ChildDeviceState.Disconnected -> Icons.Filled.CloudOff to "Paired, offline now"
                     is ChildDeviceState.NotPaired -> Icons.Filled.CloudOff to "Not connected"
+                    is ChildDeviceState.Error -> Icons.Filled.CloudOff to "Connection error"
                     ChildDeviceState.Loading -> Icons.Filled.CloudOff to "Checking..."
                 }
                 InfoRow(icon = childIcon, label = "Child Application", value = childValue)
